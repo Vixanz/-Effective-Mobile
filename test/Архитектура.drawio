@@ -1,0 +1,108 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Страница-1" id="GPKZbBhrGjzs7F71Ns82">
+    <mxGraphModel dx="1414" dy="796" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="xF5bBM2Xi8JaW0cCqRi8-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Мобильное приложение&lt;div&gt;iOS/Android&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="354" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="xF5bBM2Xi8JaW0cCqRi8-6" edge="1" parent="1" source="xF5bBM2Xi8JaW0cCqRi8-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="xF5bBM2Xi8JaW0cCqRi8-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="xF5bBM2Xi8JaW0cCqRi8-7" connectable="0" parent="xF5bBM2Xi8JaW0cCqRi8-6" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Пцбликация события" vertex="1">
+          <mxGeometry relative="1" x="-0.0667" y="-2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xF5bBM2Xi8JaW0cCqRi8-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="API Backend&lt;div&gt;REST API&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="354" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="xF5bBM2Xi8JaW0cCqRi8-3" edge="1" parent="1" source="xF5bBM2Xi8JaW0cCqRi8-1" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="xF5bBM2Xi8JaW0cCqRi8-2" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="390" y="440" as="sourcePoint" />
+            <mxPoint x="440" y="390" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xF5bBM2Xi8JaW0cCqRi8-4" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Регистрация pushToken" vertex="1">
+          <mxGeometry height="30" width="60" x="420" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="xF5bBM2Xi8JaW0cCqRi8-15" edge="1" parent="1" source="xF5bBM2Xi8JaW0cCqRi8-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="xF5bBM2Xi8JaW0cCqRi8-14">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="xF5bBM2Xi8JaW0cCqRi8-19" edge="1" parent="1" source="xF5bBM2Xi8JaW0cCqRi8-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="xF5bBM2Xi8JaW0cCqRi8-17">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="xF5bBM2Xi8JaW0cCqRi8-20" connectable="0" parent="xF5bBM2Xi8JaW0cCqRi8-19" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Отправка push через APNs" vertex="1">
+          <mxGeometry relative="1" x="0.6818" y="-4" as="geometry">
+            <mxPoint x="84" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xF5bBM2Xi8JaW0cCqRi8-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Notification Service" vertex="1">
+          <mxGeometry height="60" width="120" x="354" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="xF5bBM2Xi8JaW0cCqRi8-8" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;" value="User Datavabase" vertex="1">
+          <mxGeometry height="80" width="60" x="650" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="xF5bBM2Xi8JaW0cCqRi8-10" edge="1" parent="1" source="xF5bBM2Xi8JaW0cCqRi8-8" style="endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=2;rounded=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;startArrow=classic;startFill=1;exitPerimeter=0;" target="xF5bBM2Xi8JaW0cCqRi8-5" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="560" y="410" />
+            </Array>
+            <mxPoint x="390" y="340" as="sourcePoint" />
+            <mxPoint x="440" y="290" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xF5bBM2Xi8JaW0cCqRi8-11" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Запрос pushToken" vertex="1">
+          <mxGeometry height="30" width="60" x="550" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="xF5bBM2Xi8JaW0cCqRi8-12" edge="1" parent="1" source="xF5bBM2Xi8JaW0cCqRi8-5" style="endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=2;rounded=0;entryX=0;entryY=0;entryDx=0;entryDy=52.5;exitX=0.967;exitY=0.667;exitDx=0;exitDy=0;startArrow=classic;startFill=1;entryPerimeter=0;exitPerimeter=0;" target="xF5bBM2Xi8JaW0cCqRi8-8" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points" />
+            <mxPoint x="736" y="450" as="sourcePoint" />
+            <mxPoint x="560" y="450" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xF5bBM2Xi8JaW0cCqRi8-13" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Возврат pushToken&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="540" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="xF5bBM2Xi8JaW0cCqRi8-22" edge="1" parent="1" source="xF5bBM2Xi8JaW0cCqRi8-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="xF5bBM2Xi8JaW0cCqRi8-21">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="xF5bBM2Xi8JaW0cCqRi8-14" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Firebase Cloud Messaging" vertex="1">
+          <mxGeometry height="60" width="120" x="250" y="510" as="geometry" />
+        </mxCell>
+        <mxCell id="xF5bBM2Xi8JaW0cCqRi8-16" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Отправка push через FCM" vertex="1">
+          <mxGeometry height="30" width="60" x="240" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="xF5bBM2Xi8JaW0cCqRi8-25" edge="1" parent="1" source="xF5bBM2Xi8JaW0cCqRi8-17" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="xF5bBM2Xi8JaW0cCqRi8-24">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="xF5bBM2Xi8JaW0cCqRi8-17" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Apple Push Notification Service" vertex="1">
+          <mxGeometry height="60" width="120" x="460" y="510" as="geometry" />
+        </mxCell>
+        <mxCell id="xF5bBM2Xi8JaW0cCqRi8-21" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Android устройство" vertex="1">
+          <mxGeometry height="60" width="120" x="250" y="640" as="geometry" />
+        </mxCell>
+        <mxCell id="xF5bBM2Xi8JaW0cCqRi8-23" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Доставка push-уведомления" vertex="1">
+          <mxGeometry height="30" width="60" x="320" y="590" as="geometry" />
+        </mxCell>
+        <mxCell id="xF5bBM2Xi8JaW0cCqRi8-24" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="IOS устройство" vertex="1">
+          <mxGeometry height="60" width="120" x="460" y="640" as="geometry" />
+        </mxCell>
+        <mxCell id="xF5bBM2Xi8JaW0cCqRi8-26" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Доставка push-уведомления" vertex="1">
+          <mxGeometry height="30" width="60" x="540" y="590" as="geometry" />
+        </mxCell>
+        <mxCell id="xF5bBM2Xi8JaW0cCqRi8-28" edge="1" parent="1" source="xF5bBM2Xi8JaW0cCqRi8-27" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="xF5bBM2Xi8JaW0cCqRi8-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="xF5bBM2Xi8JaW0cCqRi8-27" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Источники событий&lt;div&gt;(Service)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="40" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="xF5bBM2Xi8JaW0cCqRi8-29" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Событие" vertex="1">
+          <mxGeometry height="30" width="60" x="180" y="370" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
